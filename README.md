@@ -7,7 +7,7 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/MyTorrents.1.3.81.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/MyTorrents-1.3.83.0.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 ## Building
@@ -28,3 +28,8 @@ msbuild src/AzureusEngine/AzureusEngine.csproj /t:Rebuild /p:Configuration=Relea
 * package with 31 files passes release preflight and portable client start smoke test
 
 Origin and licence: see `NOTICE.md`.
+
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.

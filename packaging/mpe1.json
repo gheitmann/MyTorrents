@@ -1,0 +1,177 @@
+{
+  "name": "MyTorrents",
+  "id": "f2a3b4c5-d6e7-4f8a-9b0c-1d2e3f4a5b6c",
+  "version": [
+    1,
+    3,
+    83,
+    0
+  ],
+  "author": "gheitmann",
+  "homepage": "",
+  "forum_page": "",
+  "description": "MyTorrents plugin for MediaPortal 1.39 with per-skin fallback layouts.",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{c4ac8488-62f2-48d1-a410-86a8d60a1c10}-MyTorrents.dll",
+      "dest": "%Plugins%\\windows\\MyTorrents.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{1980221d-40b4-4d54-b494-1f5de0c90dfc}-TorrentEngine.dll",
+      "dest": "%Plugins%\\windows\\TorrentEngine.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{e4b549df-9bab-4df1-9e55-f2928179efac}-TorrentSearch.dll",
+      "dest": "%Plugins%\\windows\\TorrentSearch.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{8fb322e5-f72b-4280-9a6c-7f3cea27bf20}-RSSReader.dll",
+      "dest": "%Plugins%\\windows\\RSSReader.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{1c2213ed-40a2-43ca-ac10-3a9033d7df33}-UTorrentEngine.dll",
+      "dest": "%Plugins%\\windows\\UTorrentEngine.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{efe60392-dbe7-4aa1-ad80-2fd1849886ff}-DelugeEngine.dll",
+      "dest": "%Plugins%\\windows\\DelugeEngine.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{2dba969d-ae5a-498e-bac5-bb3cf65c2d2d}-AzureusEngine.dll",
+      "dest": "%Plugins%\\windows\\AzureusEngine.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{36979ef5-9832-47da-9c4f-e21d8b0105fc}-QBittorrentEngine.dll",
+      "dest": "%Plugins%\\windows\\QBittorrentEngine.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{d6a6818a-2eee-4b38-9548-ca77ed15ce0a}-TransmissionEngine.dll",
+      "dest": "%Plugins%\\windows\\TransmissionEngine.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{0db1717f-79aa-4de0-8c95-6893664ea39f}-MyTorrents Configuration.exe",
+      "dest": "%Base%\\MyTorrents Configuration.exe",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{0c6997cb-7b93-41d3-92d9-34143bdc421b}-MyTorrents Configuration.exe.config",
+      "dest": "%Base%\\MyTorrents Configuration.exe.config",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{31659d8d-029e-413f-8b86-d6593ebda8b4}-xmwebui_1.3.2.zip",
+      "dest": "%Plugins%\\windows\\MyTorrents.Setup\\xmwebui_1.3.2.zip",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{6ae111fb-abcb-4188-bb76-00283b1e1a65}-MyTorrents.xml",
+      "dest": "%Config%\\MyTorrents.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "packaging/payload/{542191a5-efe6-44e2-b3ee-256a099e6095}-MP-MyTorrents.DialogCheckList.xml",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\1080\\MP-MyTorrents.DialogCheckList.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{024620cd-0558-4bb6-8943-eb8e24e3c912}-MP-MyTorrents.SeriesInfo.xml",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\1080\\MP-MyTorrents.SeriesInfo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{9e581757-bb54-4df8-97b7-2ab507be295b}-MP-MyTorrents.xml",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\1080\\MP-MyTorrents.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{f1c477fc-1700-44f0-b6d3-1264be3a4faa}-MP-MyTorrents_FolderBrowser.xml",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\1080\\MP-MyTorrents_FolderBrowser.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{79f6c22d-0802-438f-91ef-ab405fa3bb45}-MP-MyTorrents_TorrentDetails.xml",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\1080\\MP-MyTorrents_TorrentDetails.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{edee4a91-1d01-4f1d-a5e4-537b39e9875b}-MP-MyTorrents.DialogCheckList.xml",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\720\\MP-MyTorrents.DialogCheckList.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{2d5d8d3a-bf04-4e2a-8d31-dcc1f28bd6ab}-MP-MyTorrents.SeriesInfo.xml",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\720\\MP-MyTorrents.SeriesInfo.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{83eef60d-1d89-458d-b3ff-dd8594e1b73b}-MP-MyTorrents.xml",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\720\\MP-MyTorrents.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{832f4c19-c846-46b8-b9c1-182302802c54}-MP-MyTorrents_FolderBrowser.xml",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\720\\MP-MyTorrents_FolderBrowser.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{8a4c4b39-1575-47d0-a8e0-46d2b6bdbc3e}-MP-MyTorrents_TorrentDetails.xml",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\720\\MP-MyTorrents_TorrentDetails.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{2d0249eb-a9f9-4d0a-b41d-1f50e4f10780}-hover_mytorrents.png",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\Media\\hover_mytorrents.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{2ad803c7-93fd-4b67-ac2d-d01cc80436d4}-mytorrents_universal_bar.png",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\Media\\mytorrents_universal_bar.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{df13eb59-2b80-45ba-a5a7-883d0120948a}-mytorrents_universal_bg.jpg",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\Media\\mytorrents_universal_bg.jpg",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{4b77a747-3f66-45c6-84ae-e25c38e00d3c}-mytorrents_universal_header.png",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\Media\\mytorrents_universal_header.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{a7b2b75f-074d-452d-a441-813e3058a22c}-mytorrents_universal_logo.png",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\Media\\mytorrents_universal_logo.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{9781a1ba-37be-4764-819b-399fd587b82a}-mytorrents_universal_panel.png",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\Media\\mytorrents_universal_panel.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{a8d1949c-5216-44ca-a1a2-ecfe549d68b5}-mytorrents_universal_panel2.png",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\Media\\mytorrents_universal_panel2.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{60e56c68-5a4d-4df3-98b5-eb93e6bf23c6}-status_green.png",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\Media\\status_green.png",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{98d77f98-b6e6-46aa-9876-cfda092c202b}-status_red.png",
+      "dest": "%Plugins%\\windows\\MyTorrents.Skin\\Media\\status_red.png",
+      "update": "AlwaysOverwrite"
+    }
+  ]
+}
