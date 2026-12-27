@@ -33,3 +33,15 @@ Origin and licence: see `NOTICE.md`.
 
 The package ships only the plugin payload and no `%Skin%` files. The maintained
 MediaPortal 1.39 skins carry this plugin's layouts and media.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (MyTorrents, x64, 1920x1080, seeded test data):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Apollo | Interaction state | ![MyTorrents - Apollo - Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Apollo | Main window | ![MyTorrents - Apollo - Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Ares | Interaction state | ![MyTorrents - Ares - Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
+| Ares | Main window | ![MyTorrents - Ares - Main window](docs/screenshots/x64-Ares-main-01.png) |
