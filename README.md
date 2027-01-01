@@ -1,5 +1,13 @@
 # MyTorrents
 
+## Original project
+
+- Original repository: https://github.com/Mediaportal-Plugin-Team/mp-mytorrents
+- Original author(s): Sohvaperuna, edalex86; 2026 revival by Mark Willmer (hounddog59)
+- Licence: GNU GPL v3 (see LICENSE).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 MyTorrents plugin for MediaPortal 1.39 (x86 and x64).
 
 Ported to **MediaPortal 1.39** and built for **x86 and x64**. The plugin assembly is
